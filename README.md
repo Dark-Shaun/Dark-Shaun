@@ -4,8 +4,6 @@ Carnegie Mellon alum · shipping in public</p>
 
 <p align="center">
   <a href="https://dark-shaun.github.io/NotchStudio/"><img src="https://img.shields.io/badge/New-Notch%20Studio%201.0-5DCAA5?style=for-the-badge&logo=apple&logoColor=white" alt="New: Notch Studio 1.0"></a>
-  <a href="https://www.linkedin.com/in/shaunak-alshi-619469186"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://twitter.com/alshishaunak"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="mailto:shaunak111sa@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
